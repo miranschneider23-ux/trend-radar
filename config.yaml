@@ -9,6 +9,11 @@ watchlist:
   - Nick Shirley
   - Clavicular
 
+# Optional: custom news searches for names that are ambiguous on their own.
+news_queries:
+  Clavicular: '"Clavicular" (streamer OR looksmaxxing OR Kick OR Twitch)'
+  Brandon Gill: '"Brandon Gill" congressman'
+
 # Looksmaxxing: the whole scene, not one person.
 topics:
   looksmaxxing:

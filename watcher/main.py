@@ -36,7 +36,8 @@ def fetch_all(cfg):
         tag = "looksmaxxing" if "looksmax" in sub.lower() else ""
         jobs.append((sources.reddit, (sub, tag)))
     queries = list(cfg.get("watchlist", [])) + list(cfg.get("topics", {}).get("looksmaxxing", []))[:6]
-    jobs += [(sources.google_news, (q,)) for q in queries]
+    custom = cfg.get("news_queries") or {}
+    jobs += [(sources.google_news, (custom.get(q, f'"{q}"'),)) for q in queries]
     jobs += [(sources.polymarket_markets, ()), (sources.kalshi_markets, ())]
     with ThreadPoolExecutor(max_workers=8) as ex:
         results = list(ex.map(lambda j: (j[0].__name__, j[1], j[0](*j[1])), jobs))

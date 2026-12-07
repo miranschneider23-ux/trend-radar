@@ -59,7 +59,7 @@ def _rss(url, source, kind, prefix):
 
 @_safe
 def google_news(query: str) -> list[Item]:
-    q = urllib.parse.quote(f'"{query}" when:1d')
+    q = urllib.parse.quote(f"{query} when:1d")
     return _rss(f"https://news.google.com/rss/search?q={q}&hl=en-US&gl=US&ceid=US:en", "news", "news", "gn")
 
 
