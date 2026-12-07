@@ -1,0 +1,48 @@
+# Trend Radar config. Edit freely: add names, terms, subreddits.
+
+# Political / people watchlist. Matched as full phrases (case-insensitive).
+watchlist:
+  - James Fishback
+  - Nick Fuentes
+  - Myron Gaines
+  - Brandon Gill
+  - Nick Shirley
+  - Clavicular
+
+# Looksmaxxing: the whole scene, not one person.
+topics:
+  looksmaxxing:
+    - looksmaxxing
+    - looksmax
+    - mewing
+    - mogging
+    - mogged
+    - bonesmashing
+    - bone smashing
+    - canthal tilt
+    - hunter eyes
+    - jawline surgery
+    - maxxing
+  creator_culture:
+    - streamer drama
+    - youtuber drama
+    - kick streamer
+    - banned on twitch
+
+subreddits:
+  - looksmaxxing
+  - LooksmaxxingAdvice
+  - Tinder        # often carries looksmax memes
+  - LivestreamFail
+  - youtubedrama
+  - popculturechat
+  - InternetCulture
+
+# Alert rules
+rules:
+  spike_multiplier: 3.0      # mentions >= 3x trailing 24h average
+  spike_min_mentions: 5      # ...and at least this many in the current window
+  odds_move_points: 10       # market price move, in percentage points
+  odds_window_minutes: 60
+  fast_post_score: 500       # reddit post score that counts as taking off
+  fast_post_max_age_hours: 6
